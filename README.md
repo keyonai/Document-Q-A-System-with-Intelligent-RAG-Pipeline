@@ -2,6 +2,10 @@
 
 My extern final project. Upload pharmaceutical PDFs and ask questions about them in plain English — the system figures out which documents are relevant, retrieves the right chunks, and generates answers with source citations.
 
+## Service version
+
+I turned this notebook into a FastAPI service that runs locally with Ollama: [Document-Q-A-RAG-API-Service](https://github.com/keyonai/Document-Q-A-RAG-API-Service). It keeps the same pipeline and Gradio interface, and adds a REST API, an evaluation script with results, tests, and Docker.
+
 ## What it does
 
 - Parses multi-page pharmaceutical PDFs and detects where each document starts and ends
